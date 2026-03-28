@@ -1,0 +1,82 @@
+# ================================================================
+# DÉPENDANCES — jamais utile à lire
+# ================================================================
+zanoxia-api/node_modules/
+zanoxia-admin/node_modules/
+zanoxia-app/node_modules/
+
+# ================================================================
+# BUILD / ARTEFACTS GÉNÉRÉS — miroirs compilés du code source
+# ================================================================
+zanoxia-api/dist/
+zanoxia-admin/.next/
+zanoxia-admin/out/
+zanoxia-app/dist/
+
+# ================================================================
+# CACHES OUTILS
+# ================================================================
+zanoxia-app/.expo/
+zanoxia-app/.expo-shared/
+zanoxia-admin/.vercel/
+zanoxia-admin/.turbo/
+**/.jest-cache/
+**/.eslintcache
+
+# ================================================================
+# COUVERTURE DE TESTS — rapports HTML/JSON, pas du code
+# ================================================================
+zanoxia-api/coverage/
+zanoxia-admin/coverage/
+zanoxia-app/coverage/
+zanoxia-api/.nyc_output/
+
+# ================================================================
+# SECRETS — ne jamais lire
+# ================================================================
+zanoxia-api/.env
+zanoxia-api/.env.local
+zanoxia-api/.env.production
+zanoxia-admin/.env.local
+zanoxia-admin/.env.production
+zanoxia-app/.env
+zanoxia-app/.env.local
+# .env.example conservés — ils documentent les variables requises
+
+# ================================================================
+# LOCKFILES — volumineux, jamais utiles à lire pour du code
+# ================================================================
+zanoxia-api/package-lock.json
+zanoxia-admin/package-lock.json
+zanoxia-app/package-lock.json
+zanoxia-api/yarn.lock
+zanoxia-admin/yarn.lock
+zanoxia-app/yarn.lock
+
+# ================================================================
+# FICHIERS AUTO-GÉNÉRÉS — ne pas modifier manuellement
+# ================================================================
+zanoxia-admin/next-env.d.ts
+
+# ================================================================
+# ASSETS BINAIRES — images, fonts (non lisibles utilement)
+# ================================================================
+zanoxia-app/assets/
+
+# ================================================================
+# CI/CD — pas pertinent pour le développement quotidien
+# ================================================================
+zanoxia-app/eas.json
+
+# ================================================================
+# LOGS
+# ================================================================
+**/*.log
+**/logs/
+zanoxia-api/npm-debug.log*
+
+# ================================================================
+# SYSTÈME
+# ================================================================
+**/.DS_Store
+**/.git/

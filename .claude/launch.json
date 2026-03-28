@@ -1,0 +1,35 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "zanoxia-api",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "zanoxia-api", "run", "start:dev"],
+      "port": 3000
+    },
+    {
+      "name": "zanoxia-admin",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "zanoxia-admin", "run", "dev"],
+      "port": 3001
+    },
+    {
+      "name": "zanoxia-app",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /Users/alexiscollignon/Documents/travail/zanoxia/zanoxia-app && npx expo start --web"],
+      "port": 8081
+    },
+    {
+      "name": "zanoxia-app-v1",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /Users/alexiscollignon/Documents/travail/zanoxia/zanoxia-app-v1 && npx expo start --web --port 8082 --clear"],
+      "port": 8082
+    },
+    {
+      "name": "zanoxia-admin-v1",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "zanoxia-admin-v1", "run", "dev"],
+      "port": 3002
+    }
+  ]
+}

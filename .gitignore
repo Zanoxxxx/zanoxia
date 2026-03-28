@@ -1,0 +1,89 @@
+# ================================================================
+# SOUS-PROJETS (repos git indépendants)
+# ================================================================
+zanoxia-api/
+zanoxia-admin/
+zanoxia-admin-v1/
+zanoxia-app/
+zanoxia-app-v1/
+
+# ================================================================
+# SYSTÈME
+# ================================================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# ================================================================
+# ÉDITEURS / IDE
+# ================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ================================================================
+# DÉPENDANCES
+# ================================================================
+zanoxia-api/node_modules/
+zanoxia-admin/node_modules/
+zanoxia-admin-v1/node_modules/
+zanoxia-app/node_modules/
+zanoxia-app-v1/node_modules/
+
+# ================================================================
+# BUILD / ARTEFACTS
+# ================================================================
+zanoxia-api/dist/
+zanoxia-admin/.next/
+zanoxia-admin/out/
+zanoxia-app/dist/
+zanoxia-app/android/
+zanoxia-app/ios/
+
+# ================================================================
+# SECRETS — ne jamais committer
+# ================================================================
+zanoxia-api/.env
+zanoxia-api/.env.local
+zanoxia-api/.env.production
+zanoxia-admin/.env.local
+zanoxia-admin/.env.production
+zanoxia-app/.env
+zanoxia-app/.env.local
+*.local
+
+# ================================================================
+# CACHES OUTILS
+# ================================================================
+zanoxia-app/.expo/
+zanoxia-app/.expo-shared/
+zanoxia-app/.eas/
+zanoxia-admin/.vercel/
+zanoxia-admin/.turbo/
+**/.eslintcache
+**/.jest-cache/
+
+# ================================================================
+# COUVERTURE DE TESTS
+# ================================================================
+zanoxia-api/coverage/
+zanoxia-admin/coverage/
+zanoxia-app/coverage/
+zanoxia-api/.nyc_output/
+
+# ================================================================
+# FICHIERS AUTO-GÉNÉRÉS
+# ================================================================
+zanoxia-admin/next-env.d.ts
+
+# ================================================================
+# LOGS
+# ================================================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
